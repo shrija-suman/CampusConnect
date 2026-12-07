@@ -1,39 +1,97 @@
-# CampusConnect
-Vite + React + TypeScript frontend, Express backend.
+# CampusConnect 🎓
 
-## Run
-```
-npm run setup      # installs frontend + backend dependencies
-npm run server     # terminal 1 -> API on http://localhost:5000
-npm run dev        # terminal 2 -> site on http://localhost:5173 (proxies /api to the backend)
-```
+**CampusConnect** is a college event and community platform designed to bring students, clubs, and campus activities together in one place.
 
-## Structure
-```
-backend/
-├── server.js          Express API (auth, clubs, events, outhouse, registrations)
+It provides a centralized space where students can explore college clubs, discover upcoming events, and stay updated about campus activities and outreach opportunities.
+
+## ✨ Features
+
+- **Clubs:** Explore college clubs and view their details.
+- **Events:** Discover upcoming campus events.
+- **Outreach:** Explore outreach opportunities.
+- **Registrations:** Manage event registrations.
+- **Authentication:** User login and authentication.
+- **Themes:** Customize the platform's appearance.
+
+## 🛠️ Tech Stack
+
+**Frontend**
+- React
+- TypeScript
+- Vite
+- CSS
+
+**Backend**
+- Node.js
+- Express.js
+
+**Data Storage**
+- JSON-based data files
+
+## 📁 Project Structure
+
+```text
+CampusConnect/
+├── backend/
+│   ├── data/
+│   ├── package.json
+│   └── server.js
+├── public/
+│   └── images/
+├── src/
+│   ├── components/
+│   ├── entities/
+│   ├── hooks/
+│   ├── lib/
+│   ├── pages/
+│   ├── App.tsx
+│   ├── index.css
+│   ├── main.tsx
+│   └── types.ts
+├── index.html
 ├── package.json
-└── data/
-    ├── clubs.js, events.js, outreach.js, registrations.js   <- seed data, edit here
-    └── store.json     created automatically (users + registrations), git-ignored
-src/
-├── App.tsx            app shell; loads data from the API
-├── main.tsx, index.css, types.ts
-├── components/        Navbar, EventCard (+RegButton), ClubCard, ClubModal, ThemePicker
-├── pages/             Auth, Events, Clubs, Outreach (the "Outhouse" tab)
-├── hooks/             useAuth, useTheme, useToast
-├── entities/          themes.json  <- add a theme here
-└── lib/               api.ts, format.ts, icons.tsx, config.ts (Google Form URL)
+└── README.md
 ```
 
-## API
-| Method | Route | Auth | Notes |
-|---|---|---|---|
-| POST | /api/auth/signup | – | hashed password, returns token + user |
-| POST | /api/auth/login | – | |
-| GET | /api/auth/me | ✓ | |
-| GET | /api/clubs, /api/events, /api/outhouse | – | |
-| GET | /api/registrations | ✓ | my registrations |
-| POST | /api/registrations | ✓ | `{ eventId }`; blocks duplicates and full events |
+## 🚀 Getting Started
 
-Set `SECRET` (env var) before deploying; the default is for development only.
+### Prerequisites
+- Node.js
+- npm
+
+### 1. Clone the repository
+
+```bash
+git clone <your-repository-url>
+cd CampusConnect
+```
+
+### 2. Install frontend dependencies
+
+```bash
+npm install
+```
+
+### 3. Start the frontend
+
+```bash
+npm run dev
+```
+
+### 4. Start the backend
+
+Open another terminal:
+
+```bash
+cd backend
+npm install
+node server.js
+```
+
+## 🎯 Purpose
+
+CampusConnect aims to make campus life more connected by bringing club information, events, registrations, and outreach activities together through a single platform.
+
+---
+
+**Developed as a college project.**
