@@ -1,0 +1,211 @@
+[
+  {
+    "key": "sky-peach",
+    "name": "Sky & Peach",
+    "bg": "#FFF6DC",
+    "sf": "#FFFFFF",
+    "tx": "#425B9A",
+    "mu": "#5A6E9E",
+    "bd": "#E8D9B0",
+    "pr": "#425B9A",
+    "sc": "#FF95A5"
+  },
+  {
+    "key": "pastel-dream",
+    "name": "Pastel Dream",
+    "bg": "#FFF4F4",
+    "sf": "#FFFFFF",
+    "tx": "#2D3748",
+    "mu": "#4A5568",
+    "bd": "#FAD2DB",
+    "pr": "#3A86FF",
+    "sc": "#BDB2FF"
+  },
+  {
+    "key": "pastel-sunset",
+    "name": "Pastel Sunset",
+    "bg": "#FFEFE3",
+    "sf": "#FFFFFF",
+    "tx": "#2D3748",
+    "mu": "#4A5568",
+    "bd": "#FFDF82",
+    "pr": "#FF84BA",
+    "sc": "#FFDF82"
+  },
+  {
+    "key": "sage-olive",
+    "name": "Sage & Olive",
+    "bg": "#D2D0A0",
+    "sf": "#FFFFFF",
+    "tx": "#537D5D",
+    "mu": "#5E7F57",
+    "bd": "#B8B582",
+    "pr": "#537D5D",
+    "sc": "#73946B"
+  },
+  {
+    "key": "slate-sage",
+    "name": "Slate & Sage",
+    "bg": "#F2EFE7",
+    "sf": "#FFFFFF",
+    "tx": "#3368A0",
+    "mu": "#5A7E9E",
+    "bd": "#D6D2C4",
+    "pr": "#3368A0",
+    "sc": "#66A3BF"
+  },
+  {
+    "key": "nordic-teal",
+    "name": "Nordic Marine",
+    "bg": "#F2F2ED",
+    "sf": "#FFFFFF",
+    "tx": "#464B71",
+    "mu": "#68709C",
+    "bd": "#D8D8D0",
+    "pr": "#118AB2",
+    "sc": "#7CD5C7"
+  },
+  {
+    "key": "re-ocean",
+    "name": "Navy Azure",
+    "bg": "#EAF0F6",
+    "sf": "#FFFFFF",
+    "tx": "#293681",
+    "mu": "#5261B0",
+    "bd": "#C5D4E8",
+    "pr": "#4274D9",
+    "sc": "#95CCDD"
+  },
+  {
+    "key": "ice-blue",
+    "name": "Ice Blue",
+    "bg": "#E3F2FD",
+    "sf": "#FFFFFF",
+    "tx": "#0D47A1",
+    "mu": "#1976D2",
+    "bd": "#90CAF9",
+    "pr": "#2196F3",
+    "sc": "#90CAF9"
+  },
+  {
+    "key": "aqua-blue",
+    "name": "Aquamarine",
+    "bg": "#D1F8EF",
+    "sf": "#FFFFFF",
+    "tx": "#3674B5",
+    "mu": "#578FCA",
+    "bd": "#A1E3F9",
+    "pr": "#3674B5",
+    "sc": "#A1E3F9"
+  },
+  {
+    "key": "rose-obsidian",
+    "name": "Rose Obsidian",
+    "bg": "#F8F4EC",
+    "sf": "#FFFFFF",
+    "tx": "#43334C",
+    "mu": "#6B5B75",
+    "bd": "#FF8FB7",
+    "pr": "#E83C91",
+    "sc": "#FF8FB7"
+  },
+  {
+    "key": "deep-plum",
+    "name": "Deep Plum",
+    "bg": "#1A1A1D",
+    "sf": "#121212",
+    "tx": "#FFFFFF",
+    "mu": "#A0A0A0",
+    "bd": "#2D2D38",
+    "pr": "#D36B9E",
+    "sc": "#A64D79"
+  },
+  {
+    "key": "neon-noir",
+    "name": "Neon Noir",
+    "bg": "#000000",
+    "sf": "#141416",
+    "tx": "#FFFFFF",
+    "mu": "#A0A0A0",
+    "bd": "#26262B",
+    "pr": "#FB2576",
+    "sc": "#B0307A"
+  },
+  {
+    "key": "neon-cyber",
+    "name": "Cyber Neon",
+    "bg": "#0F121C",
+    "sf": "#1A1E2E",
+    "tx": "#D8FFC5",
+    "mu": "#92EEFF",
+    "bd": "#2A3048",
+    "pr": "#30AFFF",
+    "sc": "#C4F7CA"
+  },
+  {
+    "key": "nordic-neon",
+    "name": "Aqua Night",
+    "bg": "#0A1B21",
+    "sf": "#102A31",
+    "tx": "#DCF3F1",
+    "mu": "#8DB9BC",
+    "bd": "#1D414A",
+    "pr": "#3DB5B0",
+    "sc": "#7FD9D2"
+  },
+  {
+    "key": "candy-mix",
+    "name": "Candy Mix",
+    "bg": "#FFF1EA",
+    "sf": "#FFFFFF",
+    "tx": "#3B2F5C",
+    "mu": "#6F628F",
+    "bd": "#F5D3E2",
+    "pr": "#7C5CFF",
+    "sc": "#FF8A5B"
+  },
+  {
+    "key": "midnight-mix",
+    "name": "Midnight Mix",
+    "bg": "#0F1226",
+    "sf": "#191D3A",
+    "tx": "#EEF0FF",
+    "mu": "#9EA6CF",
+    "bd": "#2D3363",
+    "pr": "#4FD1C5",
+    "sc": "#FF8FB1"
+  },
+  {
+    "key": "terracotta-forest",
+    "name": "Terracotta Forest",
+    "bg": "#F6EFE6",
+    "sf": "#FFFDF9",
+    "tx": "#2F3E34",
+    "mu": "#6B7A6F",
+    "bd": "#E3D5C2",
+    "pr": "#2F5D50",
+    "sc": "#D9774B"
+  },
+  {
+    "key": "christmas",
+    "name": "Christmas 🎄",
+    "bg": "#FFF7F2",
+    "sf": "#FFFFFF",
+    "tx": "#3A1A1A",
+    "mu": "#7A5A5A",
+    "bd": "#F0CFCF",
+    "pr": "#B3202A",
+    "sc": "#2E7D4F"
+  },
+  {
+    "key": "coffee",
+    "name": "Coffee ☕",
+    "bg": "#F1E6DA",
+    "sf": "#FBF6F0",
+    "tx": "#4A3426",
+    "mu": "#7D6552",
+    "bd": "#DCC8B3",
+    "pr": "#6F4E37",
+    "sc": "#B8814F"
+  }
+]
